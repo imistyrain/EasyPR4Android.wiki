@@ -1,5 +1,3 @@
-## 基于EasyPR的车牌识别android实现
-
 EasyPR4Android，基于[EasyPR](https://github.com/liuruoze/EasyPR)1.6的android实现, 提供编译好的[mrcar.apk](mrcar.apk)安装运行demo.
 
 ### 更新：
@@ -26,7 +24,7 @@ EasyPR4Android，基于[EasyPR](https://github.com/liuruoze/EasyPR)1.6的android
 
 ### 特性：
 
-* 1.支持实习摄像头识别和拍照图库浏览识别
+* 1.支持实时摄像头识别和拍照图库浏览识别
 
 * 2.jni调用OpenCV
 
